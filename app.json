@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "SoundSight",
+    "slug": "soundsight-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "SoundSight listens to room audio to detect alarms, knocks, speech watch-words, and custom sounds."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow SoundSight to access your microphone to detect alarms, knocks, and custom sounds.",
+          "enableBackgroundRecording": true
+        }
+      ]
+    ]
+  }
+}
